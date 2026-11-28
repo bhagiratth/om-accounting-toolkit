@@ -1,0 +1,21 @@
+{
+  "name": "lipsync-demo",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "audio": "espeak-ng -v hi -s 135 -f script.txt -w public/voice.wav",
+    "lipsync": "./tools/Rhubarb-Lip-Sync-1.14.0-Linux/rhubarb -r phonetic -f json --extendedShapes GHX -o public/lipsync.json public/voice.wav",
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts LipSyncDemo out/demo.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.250",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.250"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.3",
+    "typescript": "5.5.4"
+  }
+}
